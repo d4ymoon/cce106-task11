@@ -1,6 +1,9 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_crudnote/crud_service.dart';
+import 'package:firebase_crudnote/login_page.dart';
 import 'package:flutter/material.dart';
+import 'package:firebase_crudnote/auth_service.dart';
+import 'package:firebase_auth/firebase_auth.dart';
 
 class HomePage extends StatefulWidget {
   HomePage({super.key});
@@ -10,6 +13,7 @@ class HomePage extends StatefulWidget {
 }
 
 class _HomePageState extends State<HomePage> {
+  final AuthService auth = AuthService();
   final CrudService service = CrudService();
   final TextEditingController nameCtrl = TextEditingController();
   final TextEditingController qtyCtrl = TextEditingController();
@@ -24,7 +28,20 @@ class _HomePageState extends State<HomePage> {
         title: const Text('Firebase Damondamon'),
         centerTitle: true,
         backgroundColor: Colors.teal,
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.logout),
+            onPressed: () async {
+              await auth.signOut();
+              Navigator.pushReplacement(
+                context,
+                MaterialPageRoute(builder: (_) => LoginPage()),
+              );
+            },
+          )
+        ],
       ),
+
 
       floatingActionButton: FloatingActionButton(
         backgroundColor: Colors.teal,

@@ -12,7 +12,12 @@
           "package_name": "com.example.firebase_crudnote"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "519755228310-39p7s0luu2th83bhvom93cokqbi8ikit.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyDqWJ_GM4jK9CHZci6TEqgbJVmyAaLTdZA"
@@ -20,7 +25,19 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "519755228310-39p7s0luu2th83bhvom93cokqbi8ikit.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "519755228310-3o7ha02g0jt1iouv9obdtbcmasqtqhbl.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.firebaseCrudnote"
+              }
+            }
+          ]
         }
       }
     }
